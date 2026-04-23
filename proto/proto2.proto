@@ -1,0 +1,13 @@
+syntax = 'proto3';
+
+service Service2 {
+    rpc GetData (DataRequest) returns (DataResponse);
+}
+
+message DataRequest {
+    int32 id = 1;
+}
+
+message DataResponse {
+    string data = 1;
+}

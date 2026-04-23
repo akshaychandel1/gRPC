@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+service Service1 {
+    rpc GetMessage (MessageRequest) returns (MessageResponse);
+}
+
+message MessageRequest {
+    string first_name = 1;
+}
+
+message MessageResponse {
+    string res_message = 1;
+}
